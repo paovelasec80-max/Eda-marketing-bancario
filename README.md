@@ -17,9 +17,10 @@ Jupyter Notebook
 Visual Studio Code
 
 Archivos del Proyecto
-clase_panda.ipynb:ejercicios prácticos de Pandas.
-clase_numpy.ipynb:ejercicios de NumPy.
-Archivos CSV: conjuntos de datos para las prácticas.
+analisis_marketing.ipynb
+bank-additional.csv
+customer-details.xlsx
+Análisis y objetivo del proyecto word
 
 Autora
 Paola Velásquez Loor
